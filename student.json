@@ -1,0 +1,52 @@
+{
+    "1": {
+        "Name": "jay",
+        "age": 21,
+        "department": "IT"
+    },
+    "2": {
+        "Name": "aarav",
+        "age": 20,
+        "department": "Computer Science"
+    },
+    "3": {
+        "Name": "priya",
+        "age": 22,
+        "department": "Electronics"
+    },
+    "4": {
+        "Name": "rohan",
+        "age": 21,
+        "department": "Mechanical"
+    },
+    "5": {
+        "Name": "neha",
+        "age": 23,
+        "department": "Civil"
+    },
+    "6": {
+        "Name": "kabir",
+        "age": 20,
+        "department": "IT"
+    },
+    "7": {
+        "Name": "ananya",
+        "age": 22,
+        "department": "Data Science"
+    },
+    "8": {
+        "Name": "vikram",
+        "age": 21,
+        "department": "AI"
+    },
+    "9": {
+        "Name": "meera",
+        "age": 20,
+        "department": "Biotech"
+    },
+    "10": {
+        "Name": "JAY",
+        "age": 50,
+        "department": "Computer science"
+    }
+}
